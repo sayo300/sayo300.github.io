@@ -904,3 +904,22 @@ img {
     font-weight: 600;
     color: #555;
 }
+
+/* FACTS SECTION */
+.facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 3rem;
+}
+.facts__item {
+    text-align: center;
+    padding: 2rem;
+}
+.facts__cta {
+    margin-top: 3rem;
+    text-align: center;
+}
+.facts__cta a {
+    color: var(--color-primary);
+    font-weight: 600;
+}
