@@ -1,5 +1,10 @@
 'use strict';
 
+// Zapowiedzi wydarzeń znikają same po terminie z data-until
+document.querySelectorAll('[data-until]').forEach((el) => {
+    if (Date.now() > Date.parse(el.dataset.until)) el.hidden = true;
+});
+
 // =========================================
 //      ELEMENTS
 // =========================================
