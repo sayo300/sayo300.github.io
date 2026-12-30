@@ -1070,3 +1070,43 @@ img {
 }
 /* animacje boczne nie poszerzają strony na telefonie */
 .section { overflow-x: clip; }
+
+/* GALERIA: rzedy wyrownane do tej samej wysokosci, bez przycinania zdjec */
+.gallery__heading {
+    font-size: 2.6rem;
+    text-align: center;
+    margin: var(--spacing-md) 0 var(--spacing-sm);
+}
+
+.gallery__row {
+    display: flex;
+    gap: 1.6rem;
+    margin-bottom: 1.6rem;
+}
+
+.gallery__row .gallery__item {
+    display: block;
+    flex: var(--ar) 1 0;
+    aspect-ratio: var(--ar);
+    min-width: 0;
+}
+
+.gallery__row .gallery__img {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .gallery__row {
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .gallery__row .gallery__item--wide {
+        flex: 1 0 100%;
+    }
+
+    .gallery__row .gallery__item:not(.gallery__item--wide) {
+        flex: 1 0 calc(50% - 0.5rem);
+    }
+}
