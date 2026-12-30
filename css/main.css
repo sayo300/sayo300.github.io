@@ -1110,3 +1110,38 @@ img {
         flex: 1 0 calc(50% - 0.5rem);
     }
 }
+
+/* PORADNIK: wskazowki i pary zdjec */
+.article__tip {
+    background: #fbf5ec;
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--border-radius);
+    padding: 1.4rem 2rem;
+}
+.article h3 {
+    font-size: 2rem;
+    color: var(--color-secondary);
+    margin: 2.4rem 0 0.8rem;
+}
+.article__pair { display: flex; gap: 1.6rem; margin-bottom: 3rem; }
+.article__pair .article__img { flex: 1 1 0; min-width: 0; max-height: none; margin-bottom: 0; }
+
+/* KONTAKT: kod QR z dojazdem */
+.contact__qr {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: var(--spacing-md);
+    padding: 1.6rem;
+    background: var(--color-white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    scroll-margin-top: 10rem;
+}
+.contact__qr img { width: 150px; height: 150px; flex-shrink: 0; }
+.contact__qr-title { font-size: 2rem; margin-bottom: 0.6rem; }
+.contact__qr p { margin-bottom: 0.6rem; }
+.contact__qr a { color: var(--color-primary-dark); text-decoration: underline; }
+@media (max-width: 480px) {
+    .contact__qr { flex-direction: column; text-align: center; }
+}
